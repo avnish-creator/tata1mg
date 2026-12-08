@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@source "./";
+
+/* Dopamine 2.0 (Tata 1mg design system) semantic tokens */
+@theme {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-coral: #ff5443;          /* branding-1mg: primary actions + wordmark only */
+  --color-coral-press: #e8483a;
+  --color-ink: #181a1f;            /* content-primary */
+  --color-ink-2: #414752;          /* content-secondary */
+  --color-ink-3: #626a7a;          /* content-tertiary */
+  --color-ink-disabled: #a2a9b8;   /* content-disabled */
+  --color-subtle: #eef1f5;         /* background-subtle */
+  --color-moderate: #dde2eb;       /* background-moderate */
+  --color-line: #dde2eb;           /* stroke-subtle */
+  --color-line-strong: #bec5d1;    /* stroke-moderate */
+  --color-success: #308956;        /* states-success */
+  --color-error: #a3111e;          /* states-error */
+  --color-error-press: #8a0e19;
+  --color-error-tint: #fdeaea;
+  --color-teal: #086e78;           /* corporate horizon blue */
+  --color-teal-tint: #e5fdff;
+  --shadow-l1: 0 2px 4px rgba(39, 43, 51, 0.06);
+  --shadow-l2: 0 4px 12px rgba(39, 43, 51, 0.08);
+}
+
+html, body { font-family: var(--font-sans); font-weight: 500; color: var(--color-ink); background: var(--color-subtle); }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
